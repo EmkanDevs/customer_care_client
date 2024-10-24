@@ -10,6 +10,7 @@ havenir.ui.toolbar.help()
 ### Step 2: Configure Ticket Creation Webform
 1. Go the Following Doctype, "Support URL Configuration"
 2. Confiure the URL as Shown Below.
+
 ![image](https://github.com/user-attachments/assets/51dfb5b5-85cb-4b3c-86a7-10568f33109b)
    
 
