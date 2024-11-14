@@ -1,9 +1,8 @@
-frappe.provide("havenir.ui.toolbar");
-
-console.log("webform.js loaded NEwewwe");
+frappe.provide("customer_care.ui.toolbar");
 
 
-havenir.ui.toolbar.help = function () {
+
+customer_care.ui.toolbar.help = function () {
     try {
         // Make an asynchronous call to get the support URL from the server
         frappe.call({
